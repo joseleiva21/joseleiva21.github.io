@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frito Leiva — A Life in Exploration</title>
+
+    <style>
+        :root {
+            --paper: #F7F5EF;
+            --ink: #252521;
+            --stone: #777970;
+            --olive: #59634F;
+            --earth: #9B765C;
+            --line: #D8D6CE;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: auto;
+            padding: 0 40px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+            padding: 32px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .brand {
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 28px;
+        }
+
+        nav a {
+            font-size: 13px;
+            color: var(--ink);
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: var(--earth);
+        }
+
+        .hero {
+            padding: 100px 0 80px;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--stone);
+        }
+
+        h1, h2, h3 {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-weight: normal;
+            line-height: 1.15;
+        }
+
+        h1 {
+            font-size: clamp(52px, 9vw, 108px);
+            letter-spacing: -3px;
+            margin: 24px 0;
+        }
+
+        h1 em {
+            color: var(--olive);
+            font-weight: normal;
+        }
+
+        .introduction {
+            max-width: 530px;
+            font-size: 18px;
+            color: var(--stone);
+        }
+
+        .featured {
+            padding: 48px 0;
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .featured h2 {
+            font-size: clamp(32px, 5vw, 56px);
+            margin: 20px 0;
+        }
+
+        .featured p {
+            max-width: 620px;
+            color: var(--stone);
+        }
+
+        .text-link {
+            display: inline-block;
+            color: var(--olive);
+            font-size: 13px;
+            text-decoration: none;
+            border-bottom: 1px solid var(--olive);
+            padding-bottom: 4px;
+            margin-top: 12px;
+        }
+
+        .sections {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 64px;
+            margin: 36px 0 72px;
+        }
+
+        .section {
+            padding: 36px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .section h3 {
+            font-size: 36px;
+            margin: 16px 0;
+        }
+
+        .section p {
+            color: var(--stone);
+            max-width: 380px;
+        }
+
+        .status {
+            font-size: 11px;
+            letter-spacing: 1px;
+            color: var(--olive);
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 28px 0 40px;
+            border-top: 1px solid var(--line);
+            font-size: 12px;
+            color: var(--stone);
+        }
+
+        @media (max-width: 650px) {
+            .container {
+                padding: 0 24px;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 16px;
+            }
+
+            nav {
+                gap: 20px;
+            }
+
+            .hero {
+                padding: 64px 0 48px;
+            }
+
+            h1 {
+                letter-spacing: -2px;
+            }
+
+            .sections {
+                grid-template-columns: 1fr;
+            }
+
+            footer {
+                flex-direction: column;
+                gap: 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <div class="brand">FRITO LEIVA</div>
+
+            <nav aria-label="Main navigation">
+                <a href="#garden">Garden</a>
+                <a href="#essays">Essays</a>
+                <a href="#projects">Projects</a>
+                <a href="#journal">Journal</a>
+            </nav>
+        </header>
+
+        <main>
+
+            <section class="hero">
+                <div class="eyebrow">An independent personal space</div>
+
+                <h1>A life in<br><em>exploration.</em></h1>
+
+                <p class="introduction">
+                    An evolving collection of research,
+                    observations, ideas and creative endeavors.
+                    A place for things discovered, things made,
+                    and things still being figured out.
+                </p>
+            </section>
+
+            <section class="featured">
+                <div class="eyebrow">
+                    Featured research · November 2026
+                </div>
+
+                <h2>Beneath the Suburbs</h2>
+
+                <p>
+                    An investigation into the historical landscape
+                    of southeastern Mecklenburg County, North
+                    Carolina. Old maps, forgotten farmhouses,
+                    historic cemeteries and the traces of a rural
+                    world beneath modern development.
+                </p>
+
+                <a class="text-link" href="#garden">
+                    Explore the Garden &rarr;
+                </a>
+            </section>
+
+            <div class="sections">
+
+                <section class="section" id="garden">
+                    <div class="eyebrow">01 / Discovery</div>
+                    <h3>The Garden</h3>
+                    <p>
+                        A living collection of research notes,
+                        discoveries, questions and interconnected
+                        ideas.
+                    </p>
+                    <span class="status">IN DEVELOPMENT</span>
+                </section>
+
+                <section class="section" id="essays">
+                    <div class="eyebrow">02 / Reflection</div>
+                    <h3>Essays</h3>
+                    <p>
+                        Explorations of ideas, arguments and
+                        questions worth thinking about at length.
+                    </p>
+                    <span class="status">FORTHCOMING</span>
+                </section>
+
+                <section class="section" id="projects">
+                    <div class="eyebrow">03 / Creation</div>
+                    <h3>Projects</h3>
+                    <p>
+                        Experiments, designs, creative work and
+                        things built out of curiosity.
+                    </p>
+                    <span class="status">FORTHCOMING</span>
+                </section>
+
+                <section class="section" id="journal">
+                    <div class="eyebrow">04 / Experience</div>
+                    <h3>Journal</h3>
+                    <p>
+                        Observations from everyday life, travels
+                        and encounters with the world.
+                    </p>
+                    <span class="status">FORTHCOMING</span>
+                </section>
+
+            </div>
+
+        </main>
+
+        <footer>
+            <span>&copy; 2026 Frito Leiva</span>
+            <span>An ongoing work. — Version 0.1</span>
+        </footer>
+
+    </div>
+</body>
+</html>
